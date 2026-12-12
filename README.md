@@ -1,1 +1,1 @@
-# Brightlearn-Class_Notes
+# Brightlearn Class Notes
